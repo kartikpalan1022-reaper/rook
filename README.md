@@ -3,6 +3,11 @@
 A quiet place for a good game of chess. Play a friend, join an open game, or
 practice against the computer. No account is needed to play.
 
+**Try it live:** [https://rook-rzychs-preview.freebuff.site](https://rook-rzychs-preview.freebuff.site)
+
+The demo runs on Cloudflare Workers with its own database and realtime service.
+Open the link in two browsers to play both sides, or use the computer opponent.
+
 ![The Rook lobby, with the chessboard and the new game panel](docs/screenshot.png)
 
 ## Features
