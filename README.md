@@ -3,6 +3,8 @@
 A quiet place for a good game of chess. Play a friend, join an open game, or
 practice against the computer. No account is needed to play.
 
+![The Rook lobby, with the chessboard and the new game panel](docs/screenshot.png)
+
 ## Features
 
 - Responsive board with drag or click moves, legal move hints, castling,
